@@ -1,2 +1,0 @@
-# evepickuproute
-Den Pickup's
